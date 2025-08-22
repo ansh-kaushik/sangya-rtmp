@@ -1,0 +1,722 @@
+2025/08/20 22:52:04 [notice] 10888#23456: using the "select" event method
+2025/08/20 22:52:04 [notice] 10888#23456: nginx/1.14.1
+2025/08/20 22:52:04 [info] 10888#23456: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/20 22:52:04 [notice] 10888#23456: start worker processes
+2025/08/20 22:52:04 [notice] 10888#23456: start worker process 21900
+2025/08/20 22:52:04 [notice] 21900#20160: nginx/1.14.1
+2025/08/20 22:52:04 [info] 21900#20160: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/20 22:52:04 [notice] 21900#20160: create thread 26012
+2025/08/20 22:52:04 [notice] 21900#20160: create thread 20820
+2025/08/20 22:52:04 [notice] 21900#20160: create thread 10704
+2025/08/20 22:52:13 [error] 21900#26012: *1 CreateFile() "C:\nginx-rtmp-win32-dev/html/history/history.css" failed (3: The system cannot find the path specified), client: 127.0.0.1, server: , request: "GET /history/history.css HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:8080/"
+2025/08/20 22:52:13 [error] 21900#26012: *1 CreateFile() "C:\nginx-rtmp-win32-dev/html/history/history.js" failed (3: The system cannot find the path specified), client: 127.0.0.1, server: , request: "GET /history/history.js HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:8080/"
+2025/08/20 22:52:14 [error] 21900#26012: *1 CreateFile() "C:\nginx-rtmp-win32-dev/html/favicon.ico" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /favicon.ico HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:8080/"
+2025/08/20 22:53:13 [info] 21900#26012: *2 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/20 22:53:14 [info] 21900#26012: *3 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/20 22:53:14 [info] 21900#26012: *4 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/20 22:54:07 [info] 21900#26012: *5 client connected '127.0.0.1'
+2025/08/20 22:54:07 [info] 21900#26012: *5 connect: app='live' args='' flashver='FMLE/3.0 (compatible; FMSc/1.0)' swf_url='rtmp://localhost/live' tc_url='rtmp://localhost/live' page_url='' acodecs=0 vcodecs=0 object_encoding=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 22:54:07 [info] 21900#26012: *5 createStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 22:54:07 [info] 21900#26012: *5 publish: name='test' args='' type=live silent=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 22:54:30 [error] 21900#26012: *6 CreateFile() "C:\nginx-rtmp-win32-dev/html/history/history.css" failed (3: The system cannot find the path specified), client: 127.0.0.1, server: , request: "GET /history/history.css HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:8080/"
+2025/08/20 22:54:30 [error] 21900#26012: *7 CreateFile() "C:\nginx-rtmp-win32-dev/html/history/history.js" failed (3: The system cannot find the path specified), client: 127.0.0.1, server: , request: "GET /history/history.js HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:8080/"
+2025/08/20 22:55:31 [info] 21900#26012: *8 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/20 22:58:46 [error] 21900#26012: *9 CreateFile() "C:\nginx-rtmp-win32-dev/html/live/mystream.flv" failed (3: The system cannot find the path specified), client: 127.0.0.1, server: , request: "GET /live/mystream.flv HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/live"
+2025/08/20 22:58:51 [error] 21900#26012: *9 CreateFile() "C:\nginx-rtmp-win32-dev/html/live/mystream.flv" failed (3: The system cannot find the path specified), client: 127.0.0.1, server: , request: "GET /live/mystream.flv HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/live"
+2025/08/20 22:59:46 [info] 21900#26012: *10 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/20 22:59:50 [notice] 21624#21080: signal process started
+2025/08/20 22:59:50 [notice] 10888#23456: exiting
+2025/08/20 22:59:50 [notice] 21900#20160: gracefully shutting down
+2025/08/20 22:59:50 [notice] 21900#20820: exiting
+2025/08/20 22:59:55 [notice] 10888#23456: exit
+2025/08/20 23:03:07 [notice] 17932#10784: using the "select" event method
+2025/08/20 23:03:07 [notice] 17932#10784: nginx/1.14.1
+2025/08/20 23:03:07 [info] 17932#10784: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/20 23:03:07 [notice] 17932#10784: start worker processes
+2025/08/20 23:03:07 [notice] 17932#10784: start worker process 21772
+2025/08/20 23:03:07 [notice] 21772#18740: nginx/1.14.1
+2025/08/20 23:03:07 [info] 21772#18740: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/20 23:03:07 [notice] 21772#18740: create thread 22240
+2025/08/20 23:03:07 [notice] 21772#18740: create thread 24956
+2025/08/20 23:03:07 [notice] 21772#18740: create thread 5060
+2025/08/20 23:04:54 [info] 21772#22240: *1 client connected '127.0.0.1'
+2025/08/20 23:04:54 [info] 21772#22240: *1 connect: app='live' args='' flashver='FMLE/3.0 (compatible; FMSc/1.0)' swf_url='rtmp://localhost/live' tc_url='rtmp://localhost/live' page_url='' acodecs=0 vcodecs=0 object_encoding=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:04:54 [info] 21772#22240: *1 createStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:04:54 [info] 21772#22240: *1 publish: name='mystream' args='' type=live silent=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:05:06 [info] 21772#22240: *1 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:05:06 [info] 21772#22240: *1 WSARecv() failed (10053: An established connection was aborted by the software in your host machine), client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:05:06 [info] 21772#22240: *1 disconnect, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:05:06 [info] 21772#22240: *1 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:05:50 [info] 21772#22240: *2 client connected '127.0.0.1'
+2025/08/20 23:05:50 [info] 21772#22240: *2 connect: app='live' args='' flashver='LNX 9,0,124,2' swf_url='' tc_url='rtmp://localhost:1935/live' page_url='' acodecs=4071 vcodecs=252 object_encoding=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:05:50 [info] 21772#22240: *2 createStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:05:50 [info] 21772#22240: *2 play: name='mystream' args='' start=-2000 duration=0 reset=0 silent=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:05:57 [info] 21772#22240: *3 client connected '127.0.0.1'
+2025/08/20 23:05:57 [info] 21772#22240: *3 connect: app='live' args='' flashver='FMLE/3.0 (compatible; FMSc/1.0)' swf_url='rtmp://localhost/live' tc_url='rtmp://localhost/live' page_url='' acodecs=0 vcodecs=0 object_encoding=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:05:57 [info] 21772#22240: *3 createStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:05:57 [info] 21772#22240: *3 publish: name='mystream' args='' type=live silent=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:06:00 [info] 21772#22240: *2 WSARecv() failed (10054: An existing connection was forcibly closed by the remote host), client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:06:00 [info] 21772#22240: *2 disconnect, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:06:00 [info] 21772#22240: *2 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:06:00 [info] 21772#22240: *4 client connected '127.0.0.1'
+2025/08/20 23:06:00 [info] 21772#22240: *4 connect: app='live' args='' flashver='LNX 9,0,124,2' swf_url='' tc_url='rtmp://localhost:1935/live' page_url='' acodecs=4071 vcodecs=252 object_encoding=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:06:00 [info] 21772#22240: *4 createStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:06:00 [info] 21772#22240: *4 play: name='mystream' args='' start=-2000 duration=0 reset=0 silent=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:06:02 [info] 21772#22240: *4 WSARecv() failed (10054: An existing connection was forcibly closed by the remote host), client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:06:02 [info] 21772#22240: *4 disconnect, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:06:02 [info] 21772#22240: *4 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:06:02 [info] 21772#22240: *5 client connected '127.0.0.1'
+2025/08/20 23:06:02 [info] 21772#22240: *5 connect: app='live' args='' flashver='LNX 9,0,124,2' swf_url='' tc_url='rtmp://localhost:1935/live' page_url='' acodecs=4071 vcodecs=252 object_encoding=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:06:02 [info] 21772#22240: *5 createStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:06:02 [info] 21772#22240: *5 play: name='mystream' args='' start=-2000 duration=0 reset=0 silent=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:06:14 [info] 21772#22240: *5 WSARecv() failed (10054: An existing connection was forcibly closed by the remote host), client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:06:14 [info] 21772#22240: *5 disconnect, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:06:14 [info] 21772#22240: *5 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:08:46 [error] 21772#22240: *6 CreateFile() "C:\nginx-rtmp-win32-dev/html/live/mystream.flv" failed (3: The system cannot find the path specified), client: 127.0.0.1, server: , request: "GET /live/mystream.flv HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/live"
+2025/08/20 23:09:10 [error] 21772#22240: *6 CreateFile() "C:\nginx-rtmp-win32-dev/temp/hls/mystream.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/mystream.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/20 23:09:17 [error] 21772#22240: *6 CreateFile() "C:\nginx-rtmp-win32-dev/temp/hls/mystream.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/mystream.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/20 23:09:47 [info] 21772#22240: *7 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/20 23:10:40 [info] 21772#22240: *3 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:10:40 [info] 21772#22240: *3 WSARecv() failed (10053: An established connection was aborted by the software in your host machine), client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:10:40 [info] 21772#22240: *3 disconnect, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:10:40 [info] 21772#22240: *3 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:10:50 [info] 21772#22240: *8 client connected '127.0.0.1'
+2025/08/20 23:10:50 [info] 21772#22240: *8 connect: app='hls' args='' flashver='FMLE/3.0 (compatible; FMSc/1.0)' swf_url='rtmp://localhost/hls' tc_url='rtmp://localhost/hls' page_url='' acodecs=0 vcodecs=0 object_encoding=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:10:50 [info] 21772#22240: *8 createStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:10:50 [info] 21772#22240: *8 publish: name='mystream' args='' type=live silent=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:12:14 [info] 21772#22240: *10 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/20 23:12:19 [info] 21772#22240: *8 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:12:19 [info] 21772#22240: *8 WSARecv() failed (10053: An established connection was aborted by the software in your host machine), client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:12:19 [info] 21772#22240: *8 disconnect, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:12:19 [info] 21772#22240: *8 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:13:31 [notice] 5976#12116: signal process started
+2025/08/20 23:13:31 [notice] 17932#10784: exiting
+2025/08/20 23:13:31 [notice] 21772#18740: gracefully shutting down
+2025/08/20 23:13:31 [notice] 21772#24956: exiting
+2025/08/20 23:13:31 [notice] 21772#22240: exiting
+2025/08/20 23:13:31 [notice] 21772#18740: exit
+2025/08/20 23:13:31 [notice] 17932#10784: worker process 21772 exited with code 0
+2025/08/20 23:13:31 [notice] 17932#10784: exit
+2025/08/20 23:13:33 [notice] 19564#5432: using the "select" event method
+2025/08/20 23:13:33 [notice] 19564#5432: nginx/1.14.1
+2025/08/20 23:13:33 [info] 19564#5432: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/20 23:13:33 [notice] 19564#5432: start worker processes
+2025/08/20 23:13:33 [notice] 19564#5432: start worker process 19992
+2025/08/20 23:13:33 [notice] 19992#6032: nginx/1.14.1
+2025/08/20 23:13:33 [info] 19992#6032: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/20 23:13:33 [notice] 19992#6032: create thread 17248
+2025/08/20 23:13:33 [notice] 19992#6032: create thread 25248
+2025/08/20 23:13:33 [notice] 19992#6032: create thread 15264
+2025/08/20 23:13:36 [notice] 18652#20600: using the "select" event method
+2025/08/20 23:13:36 [notice] 18652#20600: nginx/1.14.1
+2025/08/20 23:13:36 [info] 18652#20600: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/20 23:13:36 [notice] 18652#20600: start worker processes
+2025/08/20 23:13:36 [notice] 18652#20600: start worker process 24112
+2025/08/20 23:13:36 [notice] 24112#13584: nginx/1.14.1
+2025/08/20 23:13:36 [info] 24112#13584: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/20 23:13:36 [notice] 24112#13584: create thread 24580
+2025/08/20 23:13:36 [notice] 24112#13584: create thread 17192
+2025/08/20 23:13:36 [notice] 24112#13584: create thread 19292
+2025/08/20 23:13:58 [info] 19992#17248: *1 client connected '127.0.0.1'
+2025/08/20 23:13:58 [info] 19992#17248: *1 connect: app='hls' args='' flashver='FMLE/3.0 (compatible; FMSc/1.0)' swf_url='rtmp://localhost/hls' tc_url='rtmp://localhost/hls' page_url='' acodecs=0 vcodecs=0 object_encoding=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:13:58 [info] 19992#17248: *1 createStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:13:58 [info] 19992#17248: *1 publish: name='mystream' args='' type=live silent=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:14:04 [error] 19992#17248: *2 CreateFile() "C:\nginx-rtmp-win32-dev/temp/hls/mystream.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/mystream.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/20 23:15:04 [info] 19992#17248: *3 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/20 23:15:19 [info] 19992#17248: *1 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:15:19 [info] 19992#17248: *1 WSARecv() failed (10053: An established connection was aborted by the software in your host machine), client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:15:19 [info] 19992#17248: *1 disconnect, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:15:19 [info] 19992#17248: *1 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/20 23:15:31 [notice] 9960#5620: signal process started
+2025/08/20 23:15:31 [notice] 18652#20600: exiting
+2025/08/20 23:15:31 [notice] 24112#13584: gracefully shutting down
+2025/08/20 23:15:31 [notice] 24112#17192: exiting
+2025/08/20 23:15:31 [notice] 24112#24580: exiting
+2025/08/20 23:15:31 [notice] 24112#13584: exit
+2025/08/20 23:15:31 [notice] 18652#20600: worker process 24112 exited with code 0
+2025/08/20 23:15:31 [notice] 18652#20600: exit
+2025/08/20 23:16:37 [error] 19992#17248: *2 CreateFile() "C:\nginx-rtmp-win32-dev/temp/hls/mystream.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/mystream.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/20 23:16:39 [error] 19992#17248: *2 CreateFile() "C:\nginx-rtmp-win32-dev/temp/hls/mystream.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/mystream.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/20 23:16:42 [error] 19992#17248: *2 CreateFile() "C:\nginx-rtmp-win32-dev/temp/hls/mystream.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/mystream.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/20 23:17:21 [info] 19992#17248: *2 client 127.0.0.1 closed keepalive connection
+2025/08/21 09:03:41 [notice] 9984#2860: using the "select" event method
+2025/08/21 09:03:41 [notice] 9984#2860: nginx/1.14.1
+2025/08/21 09:03:41 [info] 9984#2860: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/21 09:03:41 [notice] 9984#2860: start worker processes
+2025/08/21 09:03:41 [notice] 9984#2860: start worker process 18360
+2025/08/21 09:03:41 [notice] 18360#10344: nginx/1.14.1
+2025/08/21 09:03:41 [info] 18360#10344: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/21 09:03:41 [notice] 18360#10344: create thread 19980
+2025/08/21 09:03:41 [notice] 18360#10344: create thread 20208
+2025/08/21 09:03:41 [notice] 18360#10344: create thread 2996
+2025/08/21 09:17:32 [notice] 10536#18132: using the "select" event method
+2025/08/21 09:17:32 [notice] 10536#18132: nginx/1.14.1
+2025/08/21 09:17:32 [info] 10536#18132: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/21 09:17:32 [notice] 10536#18132: start worker processes
+2025/08/21 09:17:32 [notice] 10536#18132: start worker process 11988
+2025/08/21 09:17:32 [notice] 11988#5140: nginx/1.14.1
+2025/08/21 09:17:32 [info] 11988#5140: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/21 09:17:32 [notice] 11988#5140: create thread 5888
+2025/08/21 09:17:32 [notice] 11988#5140: create thread 15868
+2025/08/21 09:17:32 [notice] 11988#5140: create thread 14992
+2025/08/21 09:18:43 [notice] 6600#10580: signal process started
+2025/08/21 09:18:43 [notice] 10536#18132: exiting
+2025/08/21 09:18:43 [notice] 11988#5140: gracefully shutting down
+2025/08/21 09:18:43 [notice] 11988#15868: exiting
+2025/08/21 09:18:44 [notice] 11988#5888: exiting
+2025/08/21 09:18:44 [notice] 11988#5140: exit
+2025/08/21 09:18:44 [notice] 10536#18132: worker process 11988 exited with code 0
+2025/08/21 09:18:44 [notice] 10536#18132: exit
+2025/08/21 09:18:52 [notice] 18216#10068: using the "select" event method
+2025/08/21 09:18:52 [notice] 18216#10068: nginx/1.14.1
+2025/08/21 09:18:52 [info] 18216#10068: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/21 09:18:52 [notice] 18216#10068: start worker processes
+2025/08/21 09:18:52 [notice] 18216#10068: start worker process 5596
+2025/08/21 09:18:52 [notice] 5596#11876: nginx/1.14.1
+2025/08/21 09:18:52 [info] 5596#11876: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/21 09:18:52 [notice] 5596#11876: create thread 12428
+2025/08/21 09:18:52 [notice] 5596#11876: create thread 17336
+2025/08/21 09:18:52 [notice] 5596#11876: create thread 13708
+2025/08/21 09:18:59 [info] 18360#19980: *1 client connected '127.0.0.1'
+2025/08/21 09:18:59 [info] 18360#19980: *1 connect: app='hls' args='' flashver='FMLE/3.0 (compatible; FMSc/1.0)' swf_url='rtmp://localhost/hls' tc_url='rtmp://localhost/hls' page_url='' acodecs=0 vcodecs=0 object_encoding=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 09:18:59 [info] 18360#19980: *1 createStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 09:18:59 [info] 18360#19980: *1 publish: name='mystream' args='' type=live silent=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 09:21:06 [info] 18360#19980: *3 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 09:26:29 [info] 18360#19980: *1 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 09:26:29 [info] 18360#19980: *1 WSARecv() failed (10053: An established connection was aborted by the software in your host machine), client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 09:26:29 [info] 18360#19980: *1 disconnect, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 09:26:29 [info] 18360#19980: *1 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 09:26:49 [emerg] 10756#17772: unknown directive "--->" in C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/conf/nginx.conf:25
+2025/08/21 09:27:03 [emerg] 10168#17416: unknown directive "--->" in C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/conf/nginx.conf:25
+2025/08/21 09:27:14 [emerg] 17068#19728: unknown directive "--->" in C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/conf/nginx.conf:25
+2025/08/21 09:27:20 [emerg] 7796#4360: unknown directive "--->" in C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/conf/nginx.conf:25
+2025/08/21 09:27:43 [error] 18360#19980: *4 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/mystream.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/mystream.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 09:27:45 [error] 18360#19980: *4 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/mystream.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/mystream.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 09:27:46 [emerg] 20464#19064: unknown directive "--->" in C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/conf/nginx.conf:25
+2025/08/21 09:27:48 [error] 18360#19980: *4 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/mystream.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/mystream.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 09:27:53 [info] 18360#19980: *5 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 09:28:05 [emerg] 8004#18248: unknown directive "--->" in C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/conf/nginx.conf:24
+2025/08/21 09:28:28 [notice] 5888#17452: using the "select" event method
+2025/08/21 09:28:28 [notice] 5888#17452: nginx/1.14.1
+2025/08/21 09:28:28 [info] 5888#17452: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/21 09:28:28 [notice] 5888#17452: start worker processes
+2025/08/21 09:28:28 [notice] 5888#17452: start worker process 6760
+2025/08/21 09:28:28 [notice] 6760#12960: nginx/1.14.1
+2025/08/21 09:28:28 [info] 6760#12960: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/21 09:28:28 [notice] 6760#12960: create thread 12360
+2025/08/21 09:28:28 [notice] 6760#12960: create thread 6704
+2025/08/21 09:28:28 [notice] 6760#12960: create thread 15788
+2025/08/21 09:29:20 [notice] 10160#2604: signal process started
+2025/08/21 09:29:20 [notice] 5888#17452: exiting
+2025/08/21 09:29:20 [notice] 6760#12960: gracefully shutting down
+2025/08/21 09:29:20 [notice] 6760#6704: exiting
+2025/08/21 09:29:20 [notice] 6760#12360: exiting
+2025/08/21 09:29:20 [notice] 6760#12960: exit
+2025/08/21 09:29:20 [notice] 5888#17452: worker process 6760 exited with code 0
+2025/08/21 09:29:20 [notice] 5888#17452: exit
+2025/08/21 09:29:30 [notice] 18772#20404: using the "select" event method
+2025/08/21 09:29:30 [notice] 18772#20404: nginx/1.14.1
+2025/08/21 09:29:30 [info] 18772#20404: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/21 09:29:30 [notice] 18772#20404: start worker processes
+2025/08/21 09:29:30 [notice] 18772#20404: start worker process 7536
+2025/08/21 09:29:30 [notice] 7536#15452: nginx/1.14.1
+2025/08/21 09:29:30 [info] 7536#15452: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/21 09:29:30 [notice] 7536#15452: create thread 17160
+2025/08/21 09:29:30 [notice] 7536#15452: create thread 15456
+2025/08/21 09:29:30 [notice] 7536#15452: create thread 11892
+2025/08/21 09:56:05 [info] 18360#19980: *6 client connected '127.0.0.1'
+2025/08/21 09:56:05 [info] 18360#19980: *6 connect: app='hls' args='' flashver='FMLE/3.0 (compatible; FMSc/1.0)' swf_url='rtmp://localhost/hls' tc_url='rtmp://localhost/hls' page_url='' acodecs=0 vcodecs=0 object_encoding=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 09:56:05 [info] 18360#19980: *6 createStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 09:56:05 [info] 18360#19980: *6 publish: name='mystream' args='' type=live silent=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 09:56:08 [info] 18360#19980: *6 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 09:56:08 [info] 18360#19980: *6 WSARecv() failed (10053: An established connection was aborted by the software in your host machine), client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 09:56:08 [info] 18360#19980: *6 disconnect, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 09:56:08 [info] 18360#19980: *6 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 09:56:19 [notice] 14620#22092: signal process started
+2025/08/21 09:56:19 [notice] 18772#20404: exiting
+2025/08/21 09:56:19 [notice] 7536#15452: gracefully shutting down
+2025/08/21 09:56:19 [notice] 7536#15456: exiting
+2025/08/21 09:56:20 [notice] 7536#17160: exiting
+2025/08/21 09:56:20 [notice] 7536#15452: exit
+2025/08/21 09:56:20 [notice] 18772#20404: worker process 7536 exited with code 0
+2025/08/21 09:56:20 [notice] 18772#20404: exit
+2025/08/21 09:56:23 [info] 18360#19980: *7 client connected '127.0.0.1'
+2025/08/21 09:56:23 [info] 18360#19980: *7 connect: app='hls' args='' flashver='FMLE/3.0 (compatible; FMSc/1.0)' swf_url='rtmp://localhost/hls' tc_url='rtmp://localhost/hls' page_url='' acodecs=0 vcodecs=0 object_encoding=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 09:56:23 [info] 18360#19980: *7 createStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 09:56:23 [info] 18360#19980: *7 publish: name='mystream' args='' type=live silent=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 09:56:25 [info] 18360#19980: *7 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 09:56:25 [info] 18360#19980: *7 WSARecv() failed (10053: An established connection was aborted by the software in your host machine), client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 09:56:25 [info] 18360#19980: *7 disconnect, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 09:56:25 [info] 18360#19980: *7 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 09:56:33 [notice] 3556#22408: using the "select" event method
+2025/08/21 09:56:33 [notice] 3556#22408: nginx/1.14.1
+2025/08/21 09:56:33 [info] 3556#22408: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/21 09:56:33 [notice] 3556#22408: start worker processes
+2025/08/21 09:56:33 [notice] 3556#22408: start worker process 22460
+2025/08/21 09:56:33 [notice] 22460#21348: nginx/1.14.1
+2025/08/21 09:56:33 [info] 22460#21348: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/21 09:56:33 [notice] 22460#21348: create thread 21732
+2025/08/21 09:56:33 [notice] 22460#21348: create thread 15868
+2025/08/21 09:56:33 [notice] 22460#21348: create thread 11964
+2025/08/21 09:56:39 [info] 18360#19980: *8 client connected '127.0.0.1'
+2025/08/21 09:56:39 [info] 18360#19980: *8 connect: app='hls' args='' flashver='FMLE/3.0 (compatible; FMSc/1.0)' swf_url='rtmp://localhost/hls' tc_url='rtmp://localhost/hls' page_url='' acodecs=0 vcodecs=0 object_encoding=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 09:56:39 [info] 18360#19980: *8 createStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 09:56:39 [info] 18360#19980: *8 publish: name='mystream' args='' type=live silent=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 09:58:06 [notice] 21912#2456: signal process started
+2025/08/21 09:58:06 [notice] 3556#22408: exiting
+2025/08/21 09:58:06 [notice] 22460#21348: gracefully shutting down
+2025/08/21 09:58:06 [notice] 22460#15868: exiting
+2025/08/21 09:58:06 [notice] 22460#21732: exiting
+2025/08/21 09:58:06 [notice] 22460#21348: exit
+2025/08/21 09:58:06 [notice] 3556#22408: worker process 22460 exited with code 0
+2025/08/21 09:58:06 [notice] 3556#22408: exit
+2025/08/21 09:58:26 [info] 5596#12428: *1 client connected '127.0.0.1'
+2025/08/21 09:58:26 [info] 5596#12428: *1 connect: app='hls' args='' flashver='FMLE/3.0 (compatible; FMSc/1.0)' swf_url='rtmp://localhost/hls' tc_url='rtmp://localhost/hls' page_url='' acodecs=0 vcodecs=0 object_encoding=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 09:58:26 [info] 5596#12428: *1 createStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 09:58:26 [info] 5596#12428: *1 publish: name='mystream' args='' type=live silent=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 09:58:48 [notice] 1828#7352: using the "select" event method
+2025/08/21 09:58:48 [notice] 1828#7352: nginx/1.14.1
+2025/08/21 09:58:48 [info] 1828#7352: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/21 09:58:48 [notice] 1828#7352: start worker processes
+2025/08/21 09:58:48 [notice] 1828#7352: start worker process 12592
+2025/08/21 09:58:48 [notice] 12592#20536: nginx/1.14.1
+2025/08/21 09:58:48 [info] 12592#20536: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/21 09:58:48 [notice] 12592#20536: create thread 21768
+2025/08/21 09:58:48 [notice] 12592#20536: create thread 12036
+2025/08/21 09:58:48 [notice] 12592#20536: create thread 21276
+2025/08/21 09:58:55 [info] 12592#21768: *1 client connected '127.0.0.1'
+2025/08/21 09:58:55 [info] 12592#21768: *1 connect: app='hls' args='' flashver='FMLE/3.0 (compatible; FMSc/1.0)' swf_url='rtmp://localhost/hls' tc_url='rtmp://localhost/hls' page_url='' acodecs=0 vcodecs=0 object_encoding=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 09:58:55 [info] 12592#21768: *1 connect: application not found: 'hls', client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 09:58:55 [info] 12592#21768: *1 disconnect, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 09:58:55 [info] 12592#21768: *1 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 09:58:58 [info] 12592#21768: *2 client connected '127.0.0.1'
+2025/08/21 09:58:58 [info] 12592#21768: *2 connect: app='hls' args='' flashver='FMLE/3.0 (compatible; FMSc/1.0)' swf_url='rtmp://localhost/hls' tc_url='rtmp://localhost/hls' page_url='' acodecs=0 vcodecs=0 object_encoding=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 09:58:58 [info] 12592#21768: *2 connect: application not found: 'hls', client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 09:58:58 [info] 12592#21768: *2 disconnect, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 09:58:58 [info] 12592#21768: *2 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 10:00:30 [notice] 20976#10260: using the "select" event method
+2025/08/21 10:00:30 [notice] 20976#10260: nginx/1.14.1
+2025/08/21 10:00:30 [info] 20976#10260: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/21 10:00:30 [notice] 20976#10260: start worker processes
+2025/08/21 10:00:30 [notice] 20976#10260: start worker process 17704
+2025/08/21 10:00:30 [notice] 17704#12512: nginx/1.14.1
+2025/08/21 10:00:30 [info] 17704#12512: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/21 10:00:30 [notice] 17704#12512: create thread 21060
+2025/08/21 10:00:30 [notice] 17704#12512: create thread 20572
+2025/08/21 10:00:30 [notice] 17704#12512: create thread 11840
+2025/08/21 10:00:33 [info] 17704#21060: *1 client connected '127.0.0.1'
+2025/08/21 10:00:33 [info] 17704#21060: *1 connect: app='hls' args='' flashver='FMLE/3.0 (compatible; FMSc/1.0)' swf_url='rtmp://localhost/hls' tc_url='rtmp://localhost/hls' page_url='' acodecs=0 vcodecs=0 object_encoding=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 10:00:33 [info] 17704#21060: *1 connect: application not found: 'hls', client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 10:00:33 [info] 17704#21060: *1 disconnect, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 10:00:33 [info] 17704#21060: *1 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 10:00:57 [info] 17704#21060: *2 client connected '127.0.0.1'
+2025/08/21 10:00:57 [info] 17704#21060: *2 connect: app='live' args='' flashver='FMLE/3.0 (compatible; FMSc/1.0)' swf_url='rtmp://localhost/live' tc_url='rtmp://localhost/live' page_url='' acodecs=0 vcodecs=0 object_encoding=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 10:00:57 [info] 17704#21060: *2 createStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 10:00:57 [info] 17704#21060: *2 publish: name='mystream' args='' type=live silent=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 10:00:57 [info] 17704#21060: *2 notify: publish 'localhost:8000/publish-hook', client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 10:00:57 [info] 17704#21060: *2 disconnect, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 10:00:57 [info] 17704#21060: *2 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 10:01:36 [info] 17704#21060: *4 client connected '127.0.0.1'
+2025/08/21 10:01:36 [info] 17704#21060: *4 connect: app='hls' args='' flashver='FMLE/3.0 (compatible; FMSc/1.0)' swf_url='rtmp://localhost/hls' tc_url='rtmp://localhost/hls' page_url='' acodecs=0 vcodecs=0 object_encoding=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 10:01:36 [info] 17704#21060: *4 connect: application not found: 'hls', client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 10:01:36 [info] 17704#21060: *4 disconnect, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 10:01:36 [info] 17704#21060: *4 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 10:08:03 [notice] 10620#4176: using the "select" event method
+2025/08/21 10:08:03 [notice] 10620#4176: nginx/1.14.1
+2025/08/21 10:08:03 [info] 10620#4176: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/21 10:08:03 [notice] 10620#4176: start worker processes
+2025/08/21 10:08:03 [notice] 10620#4176: start worker process 15436
+2025/08/21 10:08:03 [notice] 15436#3380: nginx/1.14.1
+2025/08/21 10:08:03 [info] 15436#3380: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/21 10:08:03 [notice] 15436#3380: create thread 18732
+2025/08/21 10:08:03 [notice] 15436#3380: create thread 18184
+2025/08/21 10:08:03 [notice] 15436#3380: create thread 10584
+2025/08/21 10:08:06 [info] 15436#18732: *1 client connected '127.0.0.1'
+2025/08/21 10:08:06 [info] 15436#18732: *1 connect: app='hls' args='' flashver='FMLE/3.0 (compatible; FMSc/1.0)' swf_url='rtmp://localhost/hls' tc_url='rtmp://localhost/hls' page_url='' acodecs=0 vcodecs=0 object_encoding=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 10:08:06 [info] 15436#18732: *1 createStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 10:08:06 [info] 15436#18732: *1 publish: name='mystream' args='' type=live silent=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 10:08:13 [info] 15436#18732: *1 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 10:08:13 [info] 15436#18732: *1 WSARecv() failed (10053: An established connection was aborted by the software in your host machine), client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 10:08:13 [info] 15436#18732: *1 disconnect, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 10:08:13 [info] 15436#18732: *1 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 10:08:13 [info] 15436#18732: *2 client connected '127.0.0.1'
+2025/08/21 10:08:13 [info] 15436#18732: *2 connect: app='hls' args='' flashver='FMLE/3.0 (compatible; FMSc/1.0)' swf_url='rtmp://localhost/hls' tc_url='rtmp://localhost/hls' page_url='' acodecs=0 vcodecs=0 object_encoding=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 10:08:13 [info] 15436#18732: *2 createStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 10:08:13 [info] 15436#18732: *2 publish: name='mystream' args='' type=live silent=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 10:10:19 [error] 15436#18732: *3 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/undefined.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/undefined.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 10:11:01 [info] 15436#18732: *3 client 127.0.0.1 closed keepalive connection
+2025/08/21 10:11:01 [info] 15436#18732: *4 client closed connection while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 10:12:28 [info] 15436#18732: *6 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 10:12:32 [info] 15436#18732: *7 client connected '127.0.0.1'
+2025/08/21 10:12:32 [info] 15436#18732: *7 connect: app='hls' args='' flashver='FMLE/3.0 (compatible; FMSc/1.0)' swf_url='rtmp://localhost/hls' tc_url='rtmp://localhost/hls' page_url='' acodecs=0 vcodecs=0 object_encoding=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 10:12:32 [info] 15436#18732: *7 createStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 10:12:32 [info] 15436#18732: *7 publish: name='mystream1' args='' type=live silent=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 10:12:40 [error] 15436#18732: *5 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/mystream1.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/mystream1.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 10:13:23 [info] 15436#18732: *7 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 10:13:23 [info] 15436#18732: *7 WSARecv() failed (10053: An established connection was aborted by the software in your host machine), client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 10:13:23 [info] 15436#18732: *7 disconnect, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 10:13:23 [info] 15436#18732: *7 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 10:13:29 [info] 15436#18732: *2 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 10:13:29 [info] 15436#18732: *2 WSARecv() failed (10053: An established connection was aborted by the software in your host machine), client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 10:13:29 [info] 15436#18732: *2 disconnect, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 10:13:29 [info] 15436#18732: *2 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 10:14:28 [error] 15436#18732: *8 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/mystream1.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/mystream1.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 10:14:30 [error] 15436#18732: *8 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/mystream1.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/mystream1.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 10:14:31 [error] 15436#18732: *8 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/mystream.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/mystream.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 10:14:33 [error] 15436#18732: *8 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/mystream1.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/mystream1.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 10:14:33 [error] 15436#18732: *5 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/mystream.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/mystream.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 10:14:36 [error] 15436#18732: *5 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/mystream.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/mystream.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 10:22:52 [notice] 22512#20724: using the "select" event method
+2025/08/21 10:22:52 [notice] 22512#20724: nginx/1.14.1
+2025/08/21 10:22:52 [info] 22512#20724: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/21 10:22:52 [notice] 22512#20724: start worker processes
+2025/08/21 10:22:52 [notice] 22512#20724: start worker process 10584
+2025/08/21 10:22:52 [notice] 10584#200: nginx/1.14.1
+2025/08/21 10:22:52 [info] 10584#200: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/21 10:22:52 [notice] 10584#200: create thread 2356
+2025/08/21 10:22:52 [notice] 10584#200: create thread 14568
+2025/08/21 10:22:52 [notice] 10584#200: create thread 6972
+2025/08/21 10:24:22 [notice] 11344#13180: using the "select" event method
+2025/08/21 10:24:22 [notice] 11344#13180: nginx/1.14.1
+2025/08/21 10:24:22 [info] 11344#13180: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/21 10:24:22 [notice] 11344#13180: start worker processes
+2025/08/21 10:24:22 [notice] 11344#13180: start worker process 13656
+2025/08/21 10:24:22 [notice] 13656#8668: nginx/1.14.1
+2025/08/21 10:24:22 [info] 13656#8668: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/21 10:24:22 [notice] 13656#8668: create thread 2652
+2025/08/21 10:24:22 [notice] 13656#8668: create thread 408
+2025/08/21 10:24:22 [notice] 13656#8668: create thread 21776
+2025/08/21 10:46:43 [error] 13656#2652: *1 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/mystream.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/mystream.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 10:46:43 [error] 13656#2652: *2 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/mystream1.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/mystream1.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 10:47:33 [error] 13656#2652: *2 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/mystream.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/mystream.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 10:47:33 [error] 13656#2652: *2 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/mystream1.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/mystream1.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 10:47:43 [info] 13656#2652: *3 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 11:06:23 [error] 13656#2652: *4 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/undefined.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/undefined.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 11:07:23 [info] 13656#2652: *5 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 11:07:31 [error] 13656#2652: *4 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/undefined.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/undefined.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 11:07:52 [info] 13656#2652: *6 client connected '127.0.0.1'
+2025/08/21 11:07:52 [info] 13656#2652: *6 connect: app='hls' args='' flashver='FMLE/3.0 (compatible; FMSc/1.0)' swf_url='rtmp://localhost/hls' tc_url='rtmp://localhost/hls' page_url='' acodecs=0 vcodecs=0 object_encoding=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 11:07:52 [info] 13656#2652: *6 createStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 11:07:52 [info] 13656#2652: *6 publish: name='ec80654bc360967a' args='' type=live silent=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 11:10:12 [error] 13656#2652: *7 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/undefined.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/undefined.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 11:10:15 [error] 13656#2652: *7 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/undefined.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/undefined.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 11:10:20 [error] 13656#2652: *7 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/undefined.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/undefined.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 11:11:01 [info] 13656#2652: *8 client closed connection while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 11:11:01 [info] 13656#2652: *7 client 127.0.0.1 closed keepalive connection
+2025/08/21 11:12:23 [info] 13656#2652: *6 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 11:12:23 [info] 13656#2652: *6 WSARecv() failed (10053: An established connection was aborted by the software in your host machine), client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 11:12:23 [info] 13656#2652: *6 disconnect, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 11:12:23 [info] 13656#2652: *6 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 11:12:37 [info] 13656#2652: *9 client connected '127.0.0.1'
+2025/08/21 11:12:37 [info] 13656#2652: *9 connect: app='hls' args='' flashver='FMLE/3.0 (compatible; FMSc/1.0)' swf_url='rtmp://localhost/hls' tc_url='rtmp://localhost/hls' page_url='' acodecs=0 vcodecs=0 object_encoding=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 11:12:37 [info] 13656#2652: *9 createStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 11:12:37 [info] 13656#2652: *9 publish: name='ec80654bc360967a' args='' type=live silent=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 11:12:44 [error] 13656#2652: *10 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/undefined.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/undefined.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 11:12:48 [error] 13656#2652: *10 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/undefined.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/undefined.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 11:13:00 [error] 13656#2652: *10 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/undefined.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/undefined.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 11:13:02 [info] 13656#2652: *9 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 11:13:02 [info] 13656#2652: *9 WSARecv() failed (10053: An established connection was aborted by the software in your host machine), client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 11:13:02 [info] 13656#2652: *9 disconnect, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 11:13:02 [info] 13656#2652: *9 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 11:13:12 [error] 13656#2652: *10 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/undefined.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/undefined.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 11:13:44 [info] 13656#2652: *11 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 11:14:33 [error] 13656#2652: *12 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/undefined.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/undefined.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 11:15:02 [error] 13656#2652: *12 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/undefined.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/undefined.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 11:15:05 [info] 13656#2652: *14 client connected '127.0.0.1'
+2025/08/21 11:15:05 [info] 13656#2652: *14 connect: app='hls' args='' flashver='FMLE/3.0 (compatible; FMSc/1.0)' swf_url='rtmp://localhost/hls' tc_url='rtmp://localhost/hls' page_url='' acodecs=0 vcodecs=0 object_encoding=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 11:15:05 [info] 13656#2652: *14 createStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 11:15:05 [info] 13656#2652: *14 publish: name='ec80654bc360967a' args='' type=live silent=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 11:15:12 [error] 13656#2652: *12 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/undefined.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/undefined.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 11:15:15 [error] 13656#2652: *12 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/undefined.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/undefined.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 11:15:21 [error] 13656#2652: *12 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/undefined.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/undefined.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 11:15:33 [info] 13656#2652: *13 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 11:15:36 [error] 13656#2652: *12 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/undefined.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/undefined.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 11:16:30 [error] 13656#2652: *12 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/undefined.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/undefined.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 11:16:36 [error] 13656#2652: *12 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/undefined.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/undefined.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 11:19:23 [info] 13656#2652: *14 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 11:19:23 [info] 13656#2652: *14 WSARecv() failed (10053: An established connection was aborted by the software in your host machine), client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 11:19:23 [info] 13656#2652: *14 disconnect, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 11:19:23 [info] 13656#2652: *14 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 11:20:25 [error] 13656#2652: *12 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/ec80654bc360967a.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/ec80654bc360967a.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 11:20:26 [error] 13656#2652: *12 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/ec80654bc360967a.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/ec80654bc360967a.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 11:20:28 [error] 13656#2652: *12 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/ec80654bc360967a.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/ec80654bc360967a.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 11:49:45 [error] 13656#2652: *15 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/ec80654bc360967a.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/ec80654bc360967a.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 11:50:45 [info] 13656#2652: *16 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 11:52:52 [error] 13656#2652: *17 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/5e2ae9e852d3d126.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/5e2ae9e852d3d126.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 11:53:52 [info] 13656#2652: *18 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 11:59:39 [error] 13656#2652: *19 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/17ade1403d226240.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/17ade1403d226240.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 12:00:40 [info] 13656#2652: *20 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 12:16:47 [error] 13656#2652: *21 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/17ade1403d226240.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/17ade1403d226240.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 12:16:52 [error] 13656#2652: *21 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/17ade1403d226240.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/17ade1403d226240.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 12:17:48 [info] 13656#2652: *22 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 12:22:02 [error] 13656#2652: *23 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/17ade1403d226240.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/17ade1403d226240.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 12:22:20 [error] 13656#2652: *23 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/17ade1403d226240.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/17ade1403d226240.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 12:22:21 [error] 13656#2652: *23 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/17ade1403d226240.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/17ade1403d226240.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 12:22:29 [error] 13656#2652: *23 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/17ade1403d226240.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/17ade1403d226240.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 12:23:02 [info] 13656#2652: *24 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 12:25:34 [error] 13656#2652: *25 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/17ade1403d226240.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/17ade1403d226240.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 12:26:34 [info] 13656#2652: *26 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 12:37:18 [error] 13656#2652: *27 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/17ade1403d226240.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/17ade1403d226240.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 12:38:19 [info] 13656#2652: *28 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 12:38:45 [error] 13656#2652: *29 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/2b8ec008273f4233.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/2b8ec008273f4233.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 12:39:45 [info] 13656#2652: *30 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 12:46:25 [error] 13656#2652: *31 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/2b8ec008273f4233.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/2b8ec008273f4233.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 12:47:25 [info] 13656#2652: *32 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 12:52:59 [info] 13656#2652: *33 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 12:57:52 [error] 13656#2652: *34 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/undefined.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/undefined.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 12:57:56 [info] 13656#2652: *36 client connected '127.0.0.1'
+2025/08/21 12:57:56 [info] 13656#2652: *36 connect: app='hls' args='' flashver='FMLE/3.0 (compatible; FMSc/1.0)' swf_url='rtmp://localhost/hls' tc_url='rtmp://localhost/hls' page_url='' acodecs=0 vcodecs=0 object_encoding=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 12:57:56 [info] 13656#2652: *36 createStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 12:57:56 [info] 13656#2652: *36 publish: name='ec80654bc360967a' args='' type=live silent=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 12:57:59 [error] 13656#2652: *34 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/2b8ec008273f4233.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/2b8ec008273f4233.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 12:58:15 [info] 13656#2652: *36 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 12:58:15 [info] 13656#2652: *36 WSARecv() failed (10053: An established connection was aborted by the software in your host machine), client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 12:58:15 [info] 13656#2652: *36 disconnect, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 12:58:15 [info] 13656#2652: *36 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 12:58:22 [info] 13656#2652: *37 client connected '127.0.0.1'
+2025/08/21 12:58:22 [info] 13656#2652: *37 connect: app='hls' args='' flashver='FMLE/3.0 (compatible; FMSc/1.0)' swf_url='rtmp://localhost/hls' tc_url='rtmp://localhost/hls' page_url='' acodecs=0 vcodecs=0 object_encoding=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 12:58:22 [info] 13656#2652: *37 createStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 12:58:22 [info] 13656#2652: *37 publish: name='2b8ec008273f4233' args='' type=live silent=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 12:58:27 [error] 13656#2652: *34 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/undefined.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/undefined.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 12:58:32 [error] 13656#2652: *34 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/undefined.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/undefined.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 12:58:52 [info] 13656#2652: *35 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 12:59:05 [error] 13656#2652: *34 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/undefined.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/undefined.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 12:59:10 [error] 13656#2652: *34 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/undefined.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/undefined.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 12:59:44 [error] 13656#2652: *34 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/2b8ec008273f4233.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/2b8ec008273f4233.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 12:59:53 [error] 13656#2652: *34 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/2b8ec008273f4233.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/2b8ec008273f4233.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 13:21:59 [info] 13656#2652: *37 WSARecv() failed (10054: An existing connection was forcibly closed by the remote host), client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 13:21:59 [info] 13656#2652: *37 disconnect, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 13:21:59 [info] 13656#2652: *37 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 13:31:52 [info] 13656#2652: *38 client connected '127.0.0.1'
+2025/08/21 13:31:52 [info] 13656#2652: *38 connect: app='hls' args='' flashver='FMLE/3.0 (compatible; FMSc/1.0)' swf_url='rtmp://localhost/hls' tc_url='rtmp://localhost/hls' page_url='' acodecs=0 vcodecs=0 object_encoding=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 13:31:52 [info] 13656#2652: *38 createStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 13:31:52 [info] 13656#2652: *38 publish: name='2b8ec008273f4233' args='' type=live silent=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 13:33:11 [info] 13656#2652: *40 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 13:40:04 [info] 13656#2652: *42 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 13:41:01 [info] 13656#2652: *41 client 127.0.0.1 closed keepalive connection
+2025/08/21 13:42:16 [info] 13656#2652: *44 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 14:00:43 [info] 13656#2652: *46 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 14:01:39 [info] 13656#2652: *48 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 14:02:42 [notice] 20504#23272: signal process started
+2025/08/21 14:02:42 [notice] 11344#13180: exiting
+2025/08/21 14:02:42 [notice] 13656#8668: gracefully shutting down
+2025/08/21 14:02:42 [notice] 13656#408: exiting
+2025/08/21 14:02:47 [notice] 11344#13180: exit
+2025/08/21 14:08:55 [notice] 22380#8680: using the "select" event method
+2025/08/21 14:08:55 [notice] 22380#8680: nginx/1.14.1
+2025/08/21 14:08:55 [info] 22380#8680: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/21 14:08:55 [notice] 22380#8680: start worker processes
+2025/08/21 14:08:55 [notice] 22380#8680: start worker process 7684
+2025/08/21 14:08:56 [notice] 7684#21252: nginx/1.14.1
+2025/08/21 14:08:56 [info] 7684#21252: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/21 14:08:56 [notice] 7684#21252: create thread 23752
+2025/08/21 14:08:56 [notice] 7684#21252: create thread 20972
+2025/08/21 14:08:56 [notice] 7684#21252: create thread 20988
+2025/08/21 14:09:03 [info] 7684#23752: *1 client connected '127.0.0.1'
+2025/08/21 14:09:03 [info] 7684#23752: *1 connect: app='hls' args='' flashver='FMLE/3.0 (compatible; FMSc/1.0)' swf_url='rtmp://localhost/hls' tc_url='rtmp://localhost/hls' page_url='' acodecs=0 vcodecs=0 object_encoding=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 14:09:03 [info] 7684#23752: *1 createStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 14:09:03 [info] 7684#23752: *1 publish: name='2b8ec008273f4233' args='' type=live silent=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 14:10:11 [info] 7684#23752: *3 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 14:10:52 [info] 7684#23752: *1 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 14:10:52 [info] 7684#23752: *1 WSARecv() failed (10053: An established connection was aborted by the software in your host machine), client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 14:10:52 [info] 7684#23752: *1 disconnect, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 14:10:52 [info] 7684#23752: *1 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 14:11:01 [info] 7684#23752: *2 client 127.0.0.1 closed keepalive connection
+2025/08/21 14:11:36 [error] 7684#23752: *4 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/2b8ec008273f4233.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/2b8ec008273f4233.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 14:11:37 [error] 7684#23752: *4 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/2b8ec008273f4233.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/2b8ec008273f4233.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 14:11:39 [error] 7684#23752: *4 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/2b8ec008273f4233.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/2b8ec008273f4233.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 14:11:51 [info] 7684#23752: *6 client connected '127.0.0.1'
+2025/08/21 14:11:51 [info] 7684#23752: *6 connect: app='hls' args='' flashver='FMLE/3.0 (compatible; FMSc/1.0)' swf_url='rtmp://localhost/hls' tc_url='rtmp://localhost/hls' page_url='' acodecs=0 vcodecs=0 object_encoding=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 14:11:51 [info] 7684#23752: *6 createStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 14:11:51 [info] 7684#23752: *6 publish: name='2b8ec008273f4233' args='' type=live silent=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 14:12:02 [info] 7684#23752: *5 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 14:12:11 [info] 7684#23752: *6 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 14:12:19 [info] 7684#23752: *6 WSARecv() failed (10054: An existing connection was forcibly closed by the remote host), client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 14:12:19 [info] 7684#23752: *6 disconnect, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 14:12:19 [info] 7684#23752: *6 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 14:12:56 [error] 7684#23752: *4 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/2b8ec008273f4233.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/2b8ec008273f4233.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 14:12:58 [error] 7684#23752: *4 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/2b8ec008273f4233.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/2b8ec008273f4233.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 14:13:01 [error] 7684#23752: *4 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/2b8ec008273f4233.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/2b8ec008273f4233.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 14:14:31 [info] 7684#23752: *7 client connected '127.0.0.1'
+2025/08/21 14:14:31 [info] 7684#23752: *7 connect: app='hls' args='' flashver='FMLE/3.0 (compatible; FMSc/1.0)' swf_url='rtmp://localhost/hls' tc_url='rtmp://localhost/hls' page_url='' acodecs=0 vcodecs=0 object_encoding=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 14:14:31 [info] 7684#23752: *7 createStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 14:14:31 [info] 7684#23752: *7 publish: name='2b8ec008273f4233' args='' type=live silent=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 14:15:37 [info] 7684#23752: *9 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 14:18:26 [info] 7684#23752: *11 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 14:20:53 [info] 7684#23752: *13 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 14:22:32 [info] 7684#23752: *7 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 14:22:32 [info] 7684#23752: *7 WSARecv() failed (10053: An established connection was aborted by the software in your host machine), client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 14:22:32 [info] 7684#23752: *7 disconnect, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 14:22:32 [info] 7684#23752: *7 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 14:22:56 [error] 7684#23752: *14 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/2b8ec008273f4233.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/2b8ec008273f4233.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 14:22:57 [error] 7684#23752: *14 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/2b8ec008273f4233.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/2b8ec008273f4233.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 14:22:58 [info] 7684#23752: *16 client connected '127.0.0.1'
+2025/08/21 14:22:58 [info] 7684#23752: *16 connect: app='hls' args='' flashver='FMLE/3.0 (compatible; FMSc/1.0)' swf_url='rtmp://localhost/hls' tc_url='rtmp://localhost/hls' page_url='' acodecs=0 vcodecs=0 object_encoding=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 14:22:58 [info] 7684#23752: *16 createStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 14:22:58 [info] 7684#23752: *16 publish: name='2b8ec008273f4233' args='' type=live silent=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 14:22:59 [error] 7684#23752: *14 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/2b8ec008273f4233.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/2b8ec008273f4233.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 14:23:18 [info] 7684#23752: *15 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 14:26:49 [info] 7684#23752: *18 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 14:29:11 [info] 7684#23752: *20 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 14:31:48 [info] 7684#23752: *22 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 14:34:13 [info] 7684#23752: *24 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 14:36:38 [info] 7684#23752: *26 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 14:39:03 [info] 7684#23752: *28 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 14:41:01 [info] 7684#23752: *30 client closed connection while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 14:41:01 [info] 7684#23752: *29 client 127.0.0.1 closed keepalive connection
+2025/08/21 14:42:03 [info] 7684#23752: *32 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 14:44:35 [info] 7684#23752: *16 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 14:44:35 [info] 7684#23752: *16 WSARecv() failed (10053: An established connection was aborted by the software in your host machine), client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 14:44:35 [info] 7684#23752: *16 disconnect, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 14:44:35 [info] 7684#23752: *16 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 14:44:57 [error] 7684#23752: *31 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/2b8ec008273f4233.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/2b8ec008273f4233.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 14:44:59 [error] 7684#23752: *31 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/2b8ec008273f4233.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/2b8ec008273f4233.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 14:45:02 [error] 7684#23752: *31 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/2b8ec008273f4233.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/2b8ec008273f4233.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 14:58:20 [error] 7684#23752: *33 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/2b8ec008273f4233.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/2b8ec008273f4233.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 14:59:20 [info] 7684#23752: *34 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 15:00:01 [error] 7684#23752: *35 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/2b8ec008273f4233.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/2b8ec008273f4233.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 15:00:39 [error] 7684#23752: *35 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/2b8ec008273f4233.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/2b8ec008273f4233.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 15:00:45 [info] 7684#23752: *37 client connected '127.0.0.1'
+2025/08/21 15:00:45 [info] 7684#23752: *37 connect: app='hls' args='' flashver='FMLE/3.0 (compatible; FMSc/1.0)' swf_url='rtmp://localhost/hls' tc_url='rtmp://localhost/hls' page_url='' acodecs=0 vcodecs=0 object_encoding=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 15:00:45 [info] 7684#23752: *37 createStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 15:00:45 [info] 7684#23752: *37 publish: name='2b8ec008273f4233' args='' type=live silent=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 15:00:47 [error] 7684#23752: *35 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/2b8ec008273f4233.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/2b8ec008273f4233.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/21 15:01:01 [info] 7684#23752: *36 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/21 15:02:03 [info] 7684#23752: *37 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 15:02:03 [info] 7684#23752: *37 WSARecv() failed (10053: An established connection was aborted by the software in your host machine), client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 15:02:03 [info] 7684#23752: *37 disconnect, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/21 15:02:03 [info] 7684#23752: *37 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/22 08:05:28 [notice] 18592#5604: using the "select" event method
+2025/08/22 08:05:28 [notice] 18592#5604: nginx/1.14.1
+2025/08/22 08:05:28 [info] 18592#5604: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/22 08:05:28 [notice] 18592#5604: start worker processes
+2025/08/22 08:05:28 [notice] 18592#5604: start worker process 8116
+2025/08/22 08:05:28 [notice] 8116#2196: nginx/1.14.1
+2025/08/22 08:05:28 [info] 8116#2196: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/22 08:05:28 [notice] 8116#2196: create thread 3388
+2025/08/22 08:05:28 [notice] 8116#2196: create thread 16560
+2025/08/22 08:05:28 [notice] 8116#2196: create thread 10292
+2025/08/22 08:59:12 [error] 8116#3388: *1 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/3bfe38e7022bd080.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/3bfe38e7022bd080.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/22 09:00:12 [info] 8116#3388: *2 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 09:00:50 [error] 8116#3388: *3 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/3bfe38e7022bd080.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/3bfe38e7022bd080.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/22 09:01:50 [info] 8116#3388: *4 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 09:13:30 [error] 8116#3388: *5 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/3bfe38e7022bd080.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/3bfe38e7022bd080.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/22 09:14:31 [info] 8116#3388: *6 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 09:14:35 [error] 8116#3388: *5 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/3bfe38e7022bd080.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/3bfe38e7022bd080.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/22 09:24:28 [error] 8116#3388: *7 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/3bfe38e7022bd080.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/3bfe38e7022bd080.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/22 09:25:28 [info] 8116#3388: *8 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 09:26:17 [error] 8116#3388: *9 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/3bfe38e7022bd080.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/3bfe38e7022bd080.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/22 09:26:17 [error] 8116#3388: *9 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/3bfe38e7022bd080.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/3bfe38e7022bd080.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/22 09:27:09 [error] 8116#3388: *9 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/3bfe38e7022bd080.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/3bfe38e7022bd080.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/22 09:27:09 [error] 8116#3388: *9 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/3bfe38e7022bd080.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/3bfe38e7022bd080.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/22 09:27:17 [info] 8116#3388: *10 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 09:27:17 [info] 8116#3388: *11 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 09:27:43 [error] 8116#3388: *9 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/3bfe38e7022bd080.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/3bfe38e7022bd080.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/22 09:27:43 [error] 8116#3388: *9 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/3bfe38e7022bd080.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/3bfe38e7022bd080.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/22 09:28:49 [error] 8116#3388: *9 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/3bfe38e7022bd080.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/3bfe38e7022bd080.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/22 09:28:49 [error] 8116#3388: *9 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/3bfe38e7022bd080.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/3bfe38e7022bd080.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/22 09:28:54 [info] 8116#3388: *9 client 127.0.0.1 closed keepalive connection
+2025/08/22 09:30:25 [error] 8116#3388: *12 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/3bfe38e7022bd080.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/3bfe38e7022bd080.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/22 09:30:25 [error] 8116#3388: *12 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/3bfe38e7022bd080.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/3bfe38e7022bd080.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/22 09:30:36 [error] 8116#3388: *12 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/3bfe38e7022bd080.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/3bfe38e7022bd080.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/22 09:31:13 [error] 8116#3388: *15 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/3bfe38e7022bd080.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/3bfe38e7022bd080.m3u8 HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:5173/"
+2025/08/22 09:31:25 [info] 8116#3388: *13 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 09:31:25 [info] 8116#3388: *14 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 09:32:14 [info] 8116#3388: *16 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 09:32:36 [info] 8116#3388: *17 client connected '127.0.0.1'
+2025/08/22 09:32:36 [info] 8116#3388: *17 connect: app='hls' args='' flashver='FMLE/3.0 (compatible; FMSc/1.0)' swf_url='rtmp://localhost/hls' tc_url='rtmp://localhost/hls' page_url='' acodecs=0 vcodecs=0 object_encoding=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/22 09:32:36 [info] 8116#3388: *17 createStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/22 09:32:36 [info] 8116#3388: *17 publish: name='3bfe38e7022bd080' args='' type=live silent=0, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/22 09:33:43 [info] 8116#3388: *19 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 09:34:58 [info] 8116#3388: *21 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 09:37:39 [info] 8116#3388: *24 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 09:42:39 [info] 8116#3388: *29 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 09:46:30 [info] 8116#3388: *32 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 09:51:27 [info] 8116#3388: *36 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 09:56:27 [info] 8116#3388: *40 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 09:58:55 [info] 8116#3388: *42 client 127.0.0.1 closed keepalive connection
+2025/08/22 09:58:55 [info] 8116#3388: *39 client 127.0.0.1 closed keepalive connection
+2025/08/22 09:58:55 [info] 8116#3388: *41 client 127.0.0.1 closed keepalive connection
+2025/08/22 09:59:56 [info] 8116#3388: *44 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 09:59:57 [info] 8116#3388: *46 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 10:02:21 [info] 8116#3388: *48 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 10:04:51 [info] 8116#3388: *50 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 10:04:54 [info] 8116#3388: *52 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 10:10:15 [info] 8116#3388: *56 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 10:14:10 [info] 8116#3388: *60 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 10:15:41 [info] 8116#3388: *62 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 10:18:38 [info] 8116#3388: *66 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 10:23:38 [info] 8116#3388: *70 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 10:28:38 [info] 8116#3388: *73 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 10:28:54 [info] 8116#3388: *75 client 127.0.0.1 closed keepalive connection
+2025/08/22 10:28:54 [info] 8116#3388: *74 client 127.0.0.1 closed keepalive connection
+2025/08/22 10:28:54 [info] 8116#3388: *72 client 127.0.0.1 closed keepalive connection
+2025/08/22 10:29:25 [notice] 17660#17688: using the "select" event method
+2025/08/22 10:29:25 [notice] 17660#17688: nginx/1.14.1
+2025/08/22 10:29:25 [info] 17660#17688: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/22 10:29:25 [notice] 17660#17688: start worker processes
+2025/08/22 10:29:25 [notice] 17660#17688: start worker process 14704
+2025/08/22 10:29:25 [notice] 14704#8668: nginx/1.14.1
+2025/08/22 10:29:25 [info] 14704#8668: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/22 10:29:25 [notice] 14704#8668: create thread 5612
+2025/08/22 10:29:25 [notice] 14704#8668: create thread 5288
+2025/08/22 10:29:25 [notice] 14704#8668: create thread 18564
+2025/08/22 10:29:47 [notice] 19352#16512: using the "select" event method
+2025/08/22 10:29:47 [notice] 19352#16512: nginx/1.14.1
+2025/08/22 10:29:47 [info] 19352#16512: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/22 10:29:47 [notice] 19352#16512: start worker processes
+2025/08/22 10:29:47 [notice] 19352#16512: start worker process 14700
+2025/08/22 10:29:47 [notice] 14700#20852: nginx/1.14.1
+2025/08/22 10:29:47 [info] 14700#20852: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/22 10:29:47 [notice] 14700#20852: create thread 21544
+2025/08/22 10:29:47 [notice] 14700#20852: create thread 9144
+2025/08/22 10:29:47 [notice] 14700#20852: create thread 16196
+2025/08/22 10:29:56 [info] 8116#3388: *79 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 10:34:56 [info] 8116#3388: *82 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 10:39:56 [info] 8116#3388: *85 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 10:40:19 [info] 8116#3388: *87 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 10:44:27 [info] 8116#3388: *89 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 10:49:27 [info] 8116#3388: *91 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 10:54:27 [info] 8116#3388: *93 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 10:58:54 [info] 8116#3388: *95 client closed connection while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 10:58:54 [info] 8116#3388: *94 client 127.0.0.1 closed keepalive connection
+2025/08/22 10:59:57 [info] 8116#3388: *97 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 11:04:57 [info] 8116#3388: *99 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 11:09:57 [info] 8116#3388: *101 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 11:14:57 [info] 8116#3388: *103 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 11:19:57 [info] 8116#3388: *105 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 11:23:33 [info] 8116#3388: *107 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 11:24:41 [info] 8116#3388: *109 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 11:24:57 [info] 8116#3388: *111 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 11:25:31 [info] 8116#3388: *113 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 11:26:39 [info] 8116#3388: *115 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 11:27:47 [info] 8116#3388: *117 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 11:28:54 [info] 8116#3388: *119 client closed connection while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 11:28:54 [info] 8116#3388: *118 client 127.0.0.1 closed keepalive connection
+2025/08/22 11:28:54 [info] 8116#3388: *123 client closed connection while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 11:28:54 [info] 8116#3388: *122 client 127.0.0.1 closed keepalive connection
+2025/08/22 11:28:54 [info] 8116#3388: *121 client closed connection while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 11:28:54 [info] 8116#3388: *120 client 127.0.0.1 closed keepalive connection
+2025/08/22 11:29:55 [info] 8116#3388: *126 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 11:29:55 [info] 8116#3388: *127 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 11:29:57 [info] 8116#3388: *129 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 11:30:28 [info] 8116#3388: *17 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/22 11:30:28 [info] 8116#3388: *17 WSARecv() failed (10053: An established connection was aborted by the software in your host machine), client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/22 11:30:28 [info] 8116#3388: *17 disconnect, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/22 11:30:28 [info] 8116#3388: *17 deleteStream, client: 127.0.0.1, server: 0.0.0.0:1935
+2025/08/22 11:30:52 [error] 8116#3388: *130 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/3bfe38e7022bd080.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/3bfe38e7022bd080.m3u8 HTTP/1.1", host: "localhost:8080"
+2025/08/22 11:30:54 [error] 8116#3388: *130 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/3bfe38e7022bd080.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/3bfe38e7022bd080.m3u8 HTTP/1.1", host: "localhost:8080"
+2025/08/22 11:30:57 [error] 8116#3388: *130 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/3bfe38e7022bd080.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/3bfe38e7022bd080.m3u8 HTTP/1.1", host: "localhost:8080"
+2025/08/22 11:31:07 [info] 8116#3388: *131 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 11:38:35 [error] 8116#3388: *132 CreateFile() "C:\Users\anshk\Desktop\dt\Desktop3(Dev)\web-projects\SANGYA\backend-prof\nginx/temp/hls/3bfe38e7022bd080.m3u8" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /hls/3bfe38e7022bd080.m3u8 HTTP/1.1", host: "localhost:8080"
+2025/08/22 11:39:35 [info] 8116#3388: *133 client timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while waiting for request, client: 127.0.0.1, server: 0.0.0.0:8080
+2025/08/22 11:57:08 [notice] 20184#11232: using the "select" event method
+2025/08/22 11:57:08 [notice] 20184#11232: nginx/1.14.1
+2025/08/22 11:57:08 [info] 20184#11232: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/22 11:57:08 [notice] 20184#11232: start worker processes
+2025/08/22 11:57:08 [notice] 20184#11232: start worker process 3384
+2025/08/22 11:57:08 [notice] 3384#5864: nginx/1.14.1
+2025/08/22 11:57:08 [info] 3384#5864: OS: 260200 build:9200, "", suite:300, type:1
+2025/08/22 11:57:08 [notice] 3384#5864: create thread 20312
+2025/08/22 11:57:08 [notice] 3384#5864: create thread 10252
+2025/08/22 11:57:08 [notice] 3384#5864: create thread 6388
